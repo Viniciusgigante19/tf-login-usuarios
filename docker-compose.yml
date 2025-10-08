@@ -43,6 +43,8 @@ services:
       - .:/app
       - nodemodules-aula07-volume:/app/node_modules
     restart: unless-stopped
+    ports:
+      - "3000:3000"   
     environment:
       - IS_CONTAINER=TRUE
       - POSTGRES_HOST=postgres_host
@@ -52,7 +54,7 @@ services:
     networks:
       app-network:
         aliases:
-            - nodeweb_host
+          - nodeweb_host
 
   #NODE CLI
   nodecli-container:
