@@ -465,4 +465,4 @@ app-network
 | Node Vite HMR    | 5173    | **5173** | http://localhost:5173  |
 
 
-docker exec -it unifaat-frontend-aula07-views-ssr-ssg-postgres-container-1 psql -U meu_usuario -d minha_base
+docker exec -it tf-login-usuarios-postgres-container-1 psql -U meu_usuario -d minha_base

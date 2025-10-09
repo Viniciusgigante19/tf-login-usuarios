@@ -4,6 +4,7 @@ import chalk from 'chalk';
 import "./bootstrap/app.js"
 import routes from "./routes/routes.js";
 import initRelations from "./config/sequelize_relations.js";
+import cookieParser from 'cookie-parser';
 
 /** Iniciar roteador */
 const app = express();
@@ -12,6 +13,8 @@ const app = express();
 app.use("/", routes);
 
 initRelations();
+
+app.use(cookieParser());
 
 const nodePort = 3000;
 
