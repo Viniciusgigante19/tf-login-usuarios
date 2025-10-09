@@ -6,10 +6,14 @@ import UpdateController from '../app/Http/Controllers/User/Api/UpdateController.
 import DeleteController from '../app/Http/Controllers/User/Api/DeleteController.js';
 import UploadPhotoController from '../app/Http/Controllers/User/Api/UploadPhotoController.js';
 import VerifyImage from '../app/Http/Middlewares/VerifyImage.js';
+import returnUsers from '../app/Http/Controllers/User/UserViewController.js'
 
 export const usersApi = (function () {
 
     const router = Router();
+
+    // GET Pegar usuarios e tambem retornar o que esta ativo
+    router.get('/view', returnUsers);
 
     // GET Listar
     router.get('/', ListController);
